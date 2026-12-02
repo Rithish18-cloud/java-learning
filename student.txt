@@ -1,0 +1,20 @@
+<!DOCTYPE students[
+  <!ELEMENT students(student+)>
+  <!ELEMENT student(name,dept,year)>
+  <!ATTLIST student rollno ID #REQUIRED>
+  <!ELEMENT name(#PCDATA)>
+  <!ELEMENT dept(#PCDATA)>
+  <!ELEMENT year(#PCDATA)>
+]>
+<students>
+  <student rollno="S101">
+    <name>Arun Kumar</name>
+    <dept>Computer Science</dept>
+    <year>III</year>
+ </student>
+ <student rollno="S102">
+    <name>Priya Sharma</name>
+    <dept>Information Technology</dept>
+    <year>II</year>
+ </student>
+</students>
